@@ -1,4 +1,6 @@
-# Welcome to on-the-stage, a clone to the famous soundcloud [soundcloud](soundcloud.com)
+#  on-the-stage, 
+
+a clone to the famous soundcloud [soundcloud](soundcloud.com)
 
 This project done over a period of 3 weeks under the supervision of a senior programer,
 
