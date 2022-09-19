@@ -46,31 +46,37 @@ Delete item successfully.
 
 
 # Redux store shape
-
 store = {
-    session: {},
-    songDetail: {
-        songId: {
-                songData,
-                user: {userData of author},
-                album: {
-                    albumData,
-                    user: {userData of author}
-                }
-               
-                    optionalOrderedList: []
-                }
-        }
+  session: {},
+  songs: {
+    allSongs: {
+      [songId]: {
+        songData,
+      },
+      optionalOrderedList: [],
     },
-    allAlbums: {
-        albumId: {
-            albumData,
-            user: {userData of author}
-        },
-        optionalOrderedList: []
+    singleSong: {
+      songData,
+      Artist/User: {
+        artistData,
+      },
+      // Not a required feature for first 2 CRUD features
+      Album: {
+all Albums: {
+         Album by User Id: {     },
+         Album by id: {      },
+    },
+  },
+  
+  // slice of state to keep track of the song being played
+  // and to keep track of playlist/album for continuous play.
+  songPlayer: {
+    currentSong: { songData }
+   
+     
     }
-}
-
+  },
+};
 
 
 
