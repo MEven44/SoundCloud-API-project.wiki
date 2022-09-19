@@ -48,30 +48,15 @@ Delete item successfully.
 # Redux store shape
 store = {
   session: {},
-  songs: {
-    allSongs: {
-      [songId]: {
-        songData,
-      },
-      optionalOrderedList: [],
-    },
-    singleSong: {
-      songData,
-      Artist/User: {
-        artistData,
-      },
+  songs: { data from back end will shape into it }
+    for example : songs: { songs :[... ] }
+ 
       // Additional CRD
-      Album: {
-all Albums: {
-         Album by User Id: {     },
-         Album by id: {      },
-    },
-  },
+  Album: { data from back end will shape here }
+
   
-  // slice of state to keep track of the song being played
-  // and to keep track of playlist/album for continuous play.
-  songPlayer: {
-    currentSong: { songData }
+  
+ 
    
      
     }
