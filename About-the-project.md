@@ -60,7 +60,7 @@ store = {
       Artist/User: {
         artistData,
       },
-      // Not a required feature for first 2 CRUD features
+      // Additional CRD
       Album: {
 all Albums: {
          Album by User Id: {     },
