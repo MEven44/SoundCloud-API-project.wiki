@@ -26,16 +26,13 @@ this link will take you to the API routes documentation [follow this link](https
 # feature list 
 the below features will be applied to songs and albums
 
-Create:
+Create: create a new song or album.
 
 Showcase error handling for failed cases.
-Successfully create item (whatever it is your website does).
-Read:
 
-Previously created item should now be visible somewhere. Showcase this.
-Update:
+Read: show all songs and a single song
 
-Successfully update item.
+Update: update a song or an album details
 
 Showcase item being changed.
 
@@ -49,7 +46,7 @@ Delete item successfully.
 store = {
   session: {},
   songs: { data from back end will shape into it }
-    for example : songs: { songs :[... ] }
+    for example : songs: { songsList :[... ], currentSong: }
  
       // Additional CRD
   Album: { data from back end will shape here }
