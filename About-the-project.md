@@ -15,7 +15,7 @@ this app will show the ability to store sound files in the database and relate t
 
 # API Documentation
 
-this link will take you to the API routes documentation[link](https://github.com/MEven44/SoundCloud-API-project/blob/main/frontend/API-docs-SoundCloud.md)
+this link will take you to the API routes documentation [follow this link](https://github.com/MEven44/SoundCloud-API-project/blob/main/frontend/API-docs-SoundCloud.md)
 
 
 # Data Base schema
